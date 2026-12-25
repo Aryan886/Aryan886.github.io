@@ -1,0 +1,64 @@
+/* Colours from the app's light and dark themes (lib/theme/tokens.dart). */
+:root {
+  color-scheme: light dark;
+  --canvas: #f7f3ec;
+  --ink: #2a211a;
+  --body: #5e5248;
+  --mute: #8a7d70;
+  --hairline: #e8e1d6;
+  --link: #1f5a9e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #0e1524;
+    --ink: #eef1f6;
+    --body: #a7b0c2;
+    --mute: #7a86a0;
+    --hairline: #26314a;
+    --link: #3a7bc8;
+  }
+}
+
+@font-face {
+  font-family: "Cal Sans";
+  src: url("/fonts/CalSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--body);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+h1, h2, h3, .brand {
+  color: var(--ink);
+  font-family: "Cal Sans", system-ui, sans-serif;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.brand { margin: 0 0 2rem; font-size: 1.25rem; }
+.brand a { color: var(--ink); text-decoration: none; }
+
+h1 { font-size: 2rem; margin: 0; }
+h2 { font-size: 1.375rem; margin: 2.25rem 0 0.5rem; padding-top: 1.5rem; border-top: 1px solid var(--hairline); }
+h3 { font-size: 1.125rem; margin: 1.5rem 0 0.25rem; }
+
+.updated { color: var(--mute); margin: 0.25rem 0 1.5rem; font-size: 0.875rem; }
+
+ul { padding-left: 1.25rem; }
+li { margin: 0.25rem 0; }
+
+a { color: var(--link); overflow-wrap: anywhere; }
